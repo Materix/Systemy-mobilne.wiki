@@ -1,6 +1,6 @@
 # Temat 10: Wykrywanie pozycji urządzenia mobilnego za pomocą magnetometru
 
-Projekt przygotowany w ramach przedmiotu _Systemy mobilne_ na drugim semestrze studiów magisterskich na Akagemi Górniczo-Hutniczej w Krakowie (wydział IEiT)
+Projekt przygotowywany w ramach przedmiotu _Systemy mobilne_ na drugim semestrze studiów magisterskich na Akademii Górniczo-Hutniczej w Krakowie (Wydział IEiT)
 
 ## Cel projektu
 
